@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Anatomy of a Web Document</title>
+</head>
+
+<body>
+
+<header id="top">
+    <h1>The Anatomy of a Web Document</h1>
+    <p>A structural exploration of HTML through metaphor and hierachy</p>
+    <nav>
+        <h2>Document Navigation</h2>
+        <ul>
+            <li><a href="#skeleton">The Skeleton</a></li>
+            <li><a href="#hierachy">The Nervous System</a></li>
+            <li><a href="#organs">The Organs</a></li>
+            <li><a href="#layout">Layout Without CSS</a></li>
+            <li><a href="#reflection">Reflection</a></li>
+        </ul>
+    </nav>
+    <hr>
+</header>
+
+<main>
+
+<section id="Skeleton">
+    <h2>The Skeleton: Foundational Structure</h2>
+
+    <article>
+        <h3>The Document Type</h3>
+        <p>The <code>&lt; !DOCTYPE html&gt;</code>declaration defines the document as HTML5. It ensures the browser interprets the structure corectly.</p>
+    </article>
+
+    <article>
+        <h3>The Root Element</h3>
+        <p>The <code>&lt;html&gt;</code> element is the root of the document tree. All visible and invisible exist with this container.</p>
+    </article>
+    
+    <article>
+        <h3>Head and Body</h3>
+        <dl>
+            <dt><code>&lt;head&gt;</code></dt>
+            <dd>contains metadata, tittle, charater encoding, and document information.</dd>
+
+            <dt><code>&lt;body&gt;</code></dt>
+            <dd>Contains all visible content rendered by the browser.</dd>
+        </dl>
+    </article>
+</section>
+
+<hr>
+
+<section id="hierachy">
+    <h2>The Nervous System: Hierachy and Relationships</h2>
+
+    <article>
+        <h3>Heading Structures</h3>
+        <p>HTML uses a logical hierachy of headings:</p>
+
+        <ol>
+            <li>H1─Main identity of the document</li>
+            <li>H2─Major sections</li>
+            <li>H3─Subsections</li>
+            <li>H4-H6─Deeper structural layers</li>
+        </ol>
+    </article>
+
+    <article>
+        <h3>Document Tree Representation</h3>
+        <pre>
+    html
+      └body
+        ├header
+        ├main
+        │   ├ section
+        │   │      └article
+        │   └ section
+        ├aside
+        ├footer
+        </pre>
+        <p>This structure demonstrates how HTML documents follow a nested tree model.</p>
+    </article>
+</section>
+
+<hr>
+
+<section id="Organs">
+    <h2>The organs: Semantic Meaning</h2>
+
+    <artcle>
+        <h3>Sectioning Elements</h3>
+        <ul>
+        <h3>Sectioning Elements</h3>
+            <li><code>&lt;section&gt;</code> ─ Groups related thematic content</li>
+            <li><code>&lt;article&gt;</code> ─ Self contained content block</li>
+            <li><code>&lt;aside&gt;</code> ─ supplementary information</li>
+            <li><code>&lt;nav&gt;</code> ─ Navigation links</li>
+        </ul>
+    </artcle>
+
+    <article>
+        <h3>inline vs Block Elements</h3>
+        <p>
+            A <strong>block element</strong> occupies full width and creates structural separation.
+            An <em>inline element</em> flows within text without breaking structure.
+        </p>
+        <p>
+            Example: The abbreviation <abbr title="Hyper text Markup language">HTML</abbr>
+            demonstrates semantic enhancement within inline context.
+        </p>
+    </article>
+
+    <article>
+        <h3>Quotations and Time</h3>
+        <blockquote>
+            "Semantic HTMl introducing meaning to the web,not just structure."
+        </blockquote>
+        <p>
+            HTML5 became a recommendation in
+            <time datetime="2014">2014</time>, marking a shift toward a semantic richness.
+        </p>
+    </article>
+    
+    <article>
+        <h3>Figures</h3>
+        <Figures>
+            <pre>
+&lt;section&gt;
+    &lt;article&gt;
+        &lt;p&gt;Content&lt;/p&gt;
+    &ltcc;article&gt;
+&lt;section&gt;
+            </pre>
+        </Figures>
+    </article>
+</section>
+
+<hr>
+
+<secton id="Layout">
+    <h2>layout without CSS</h2>
+
+    <article>
+        <h3>Table-Based Structural Simulation</h3>
+
+    <table border="1"></table>
+        <caption>Structural layout Simulation</caption>
+        <thead>
+            <tr>
+                <th>Region</th>
+                <th>Purpose</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Header</td>
+                <td>Identify and navigation</td>
+            </tr>
+            <tr>
+                <td>Main</td>
+                <td>Primary structured content</td>
+            </tr>
+            <tr>
+                <td>Aside</td>
+                <td>Supplementary information</td>
+            </tr>
+            <tr>
+                <td>Footer</td>
+                <td>Closing and metadata</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p>
+        Historical, tables were used for layout.In modern HTML,they are reserved for tabular data.
+    </p>
+ </article>
+
+ <article>
+    <h3>Expandle Knowledge</h3>
+    <details>
+        <summary>Why avoid using &lt;div&gt; everywhere?</summary>
+        <p>
+            While &lt;div&gt; is useful as a generic container,semantic elements provide meaning,
+            improve accessibility, and enhance search engine understanding.
+        </p>
+    </details>
+ </article>
+</secton>
+
+<hr>
+
+<section id="reflection">
+    <h2>Reflection</h2>
+    <p>
+        This document mirrors its own explanation.Each section represents a structural component of HTML.
+        Through semantic grouping, nested hierarchy,and meaningful organization, this page demonstrates
+        conceptual understanding rather than decorative styling.
+    </p>
+    <p>
+        The metaphor of anatomy emphasizes that HTML is not random tags,but an interconnected system
+        where each element plays a specific role in the structural health of the document.
+    </p>
+</section>
+
+</main>
+
+<aside>
+    <h2>HTML Timeline</h2>
+    <ul>
+        <li><time datetime="1991">1991</time> — First HTML version introduced</li>
+        <li><time datetime="1999">1999</time> — HTML 4.01 released</li>
+        <li><time datetime="2014">2014</time> — HTML5 standardized</li>
+    </ul>
+</aside>
+
+<footer>
+    <hr>
+    <p>&copy; 2026 The Anatomy of a Web Document</p>
+    <address>
+        Created for academic purposes.<br>
+        Contact: <a href="mailto:student@example.com">student@example.com</a>
+    </address>
+    <p><a href="#top">Return to Top</a></p>
+</footer>
+
+</body>
+</html>
